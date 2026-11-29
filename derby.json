@@ -84,6 +84,12 @@
     "diff": 10
    },
    {
+    "team": "Marseille",
+    "played": 12,
+    "pts": 21,
+    "diff": 9
+   },
+   {
     "team": "Brest",
     "played": 12,
     "pts": 21,
@@ -96,22 +102,22 @@
     "diff": 5
    },
    {
-    "team": "Lyon",
-    "played": 11,
-    "pts": 20,
-    "diff": 7
-   },
-   {
     "team": "Nice",
     "played": 12,
     "pts": 20,
     "diff": 5
    },
    {
-    "team": "Marseille",
-    "played": 11,
-    "pts": 18,
-    "diff": 7
+    "team": "Lyon",
+    "played": 12,
+    "pts": 20,
+    "diff": 5
+   },
+   {
+    "team": "Monaco",
+    "played": 12,
+    "pts": 20,
+    "diff": 4
    },
    {
     "team": "Lens",
@@ -120,28 +126,22 @@
     "diff": 5
    },
    {
-    "team": "Monaco",
-    "played": 11,
+    "team": "Toulouse",
+    "played": 12,
     "pts": 17,
     "diff": 2
    },
    {
     "team": "Rennes",
-    "played": 11,
+    "played": 12,
     "pts": 17,
-    "diff": 0
+    "diff": -1
    },
    {
     "team": "Lorient",
     "played": 12,
     "pts": 16,
     "diff": -1
-   },
-   {
-    "team": "Toulouse",
-    "played": 11,
-    "pts": 14,
-    "diff": 1
    },
    {
     "team": "Le Mans",
@@ -156,16 +156,16 @@
     "diff": -3
    },
    {
-    "team": "Auxerre",
-    "played": 11,
-    "pts": 11,
-    "diff": -11
-   },
-   {
     "team": "Troyes",
     "played": 12,
     "pts": 11,
     "diff": -11
+   },
+   {
+    "team": "Auxerre",
+    "played": 12,
+    "pts": 11,
+    "diff": -13
    },
    {
     "team": "Angers",
