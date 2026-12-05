@@ -46,25 +46,25 @@
  },
  "clubs": {
   "Lens": {
-   "form": "VDDNV",
+   "form": "DDNVD",
    "next": {
-    "date": "2026-12-05",
-    "time": "20h45",
+    "date": "2026-12-09",
+    "time": "21h00",
     "home": "Lens",
-    "away": "Le Havre",
-    "matchday": 13,
-    "competition": "L1"
+    "away": "Bodø/Glimt",
+    "matchday": 6,
+    "competition": "LDC"
    }
   },
   "Lille": {
-   "form": "NVVDD",
+   "form": "VVDDN",
    "next": {
-    "date": "2026-12-05",
-    "time": "17h15",
-    "home": "Lille",
-    "away": "Auxerre",
-    "matchday": 13,
-    "competition": "L1"
+    "date": "2026-12-09",
+    "time": "21h00",
+    "home": "Stuttgart",
+    "away": "Lille",
+    "matchday": 6,
+    "competition": "LDC"
    }
   }
  },
@@ -79,9 +79,21 @@
    },
    {
     "team": "Paris FC",
-    "played": 12,
-    "pts": 23,
+    "played": 13,
+    "pts": 24,
     "diff": 10
+   },
+   {
+    "team": "Monaco",
+    "played": 13,
+    "pts": 23,
+    "diff": 5
+   },
+   {
+    "team": "Lille",
+    "played": 13,
+    "pts": 22,
+    "diff": 5
    },
    {
     "team": "Marseille",
@@ -96,12 +108,6 @@
     "diff": 8
    },
    {
-    "team": "Lille",
-    "played": 12,
-    "pts": 21,
-    "diff": 5
-   },
-   {
     "team": "Nice",
     "played": 12,
     "pts": 20,
@@ -114,16 +120,16 @@
     "diff": 5
    },
    {
-    "team": "Monaco",
-    "played": 12,
-    "pts": 20,
-    "diff": 4
+    "team": "Lorient",
+    "played": 13,
+    "pts": 19,
+    "diff": 1
    },
    {
     "team": "Lens",
-    "played": 12,
+    "played": 13,
     "pts": 17,
-    "diff": 5
+    "diff": 4
    },
    {
     "team": "Toulouse",
@@ -138,22 +144,22 @@
     "diff": -1
    },
    {
-    "team": "Lorient",
-    "played": 12,
-    "pts": 16,
-    "diff": -1
-   },
-   {
     "team": "Le Mans",
-    "played": 12,
-    "pts": 14,
+    "played": 13,
+    "pts": 15,
     "diff": -5
    },
    {
     "team": "Strasbourg",
-    "played": 12,
+    "played": 13,
     "pts": 13,
-    "diff": -3
+    "diff": -5
+   },
+   {
+    "team": "Auxerre",
+    "played": 13,
+    "pts": 12,
+    "diff": -13
    },
    {
     "team": "Troyes",
@@ -162,22 +168,16 @@
     "diff": -11
    },
    {
-    "team": "Auxerre",
-    "played": 12,
-    "pts": 11,
-    "diff": -13
-   },
-   {
     "team": "Angers",
-    "played": 12,
+    "played": 13,
     "pts": 8,
-    "diff": -17
+    "diff": -18
    },
    {
     "team": "Le Havre",
-    "played": 12,
-    "pts": 2,
-    "diff": -17
+    "played": 13,
+    "pts": 5,
+    "diff": -16
    }
   ]
  },
