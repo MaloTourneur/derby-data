@@ -69,13 +69,13 @@
   }
  },
  "table": {
-  "matchday": 12,
+  "matchday": 13,
   "rows": [
    {
     "team": "PSG",
-    "played": 12,
-    "pts": 29,
-    "diff": 15
+    "played": 13,
+    "pts": 32,
+    "diff": 17
    },
    {
     "team": "Paris FC",
@@ -127,9 +127,9 @@
    },
    {
     "team": "Toulouse",
-    "played": 12,
+    "played": 13,
     "pts": 17,
-    "diff": 2
+    "diff": 0
    },
    {
     "team": "Rennes",
