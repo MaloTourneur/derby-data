@@ -48,23 +48,23 @@
   "Lens": {
    "form": "DDNVD",
    "next": {
-    "date": "2026-12-09",
-    "time": "21h00",
-    "home": "Lens",
-    "away": "Bodø/Glimt",
-    "matchday": 6,
-    "competition": "LDC"
+    "date": "2026-12-12",
+    "time": "20h45",
+    "home": "Nice",
+    "away": "Lens",
+    "matchday": 14,
+    "competition": "L1"
    }
   },
   "Lille": {
    "form": "VVDDN",
    "next": {
-    "date": "2026-12-09",
-    "time": "21h00",
-    "home": "Stuttgart",
+    "date": "2026-12-13",
+    "time": "15h00",
+    "home": "Lorient",
     "away": "Lille",
-    "matchday": 6,
-    "competition": "LDC"
+    "matchday": 14,
+    "competition": "L1"
    }
   }
  },
