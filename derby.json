@@ -69,7 +69,7 @@
   }
  },
  "table": {
-  "matchday": 13,
+  "matchday": 14,
   "rows": [
    {
     "team": "PSG",
@@ -132,16 +132,16 @@
     "diff": 1
    },
    {
+    "team": "Toulouse",
+    "played": 14,
+    "pts": 18,
+    "diff": 0
+   },
+   {
     "team": "Lens",
     "played": 13,
     "pts": 17,
     "diff": 4
-   },
-   {
-    "team": "Toulouse",
-    "played": 13,
-    "pts": 17,
-    "diff": 0
    },
    {
     "team": "Le Mans",
@@ -157,8 +157,8 @@
    },
    {
     "team": "Auxerre",
-    "played": 13,
-    "pts": 12,
+    "played": 14,
+    "pts": 13,
     "diff": -13
    },
    {
