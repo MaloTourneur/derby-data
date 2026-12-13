@@ -57,13 +57,13 @@
    }
   },
   "Lille": {
-   "form": "VVDDN",
+   "form": "VDDND",
    "next": {
-    "date": "2026-12-13",
-    "time": "15h00",
-    "home": "Lorient",
-    "away": "Lille",
-    "matchday": 14,
+    "date": "2027-01-03",
+    "time": "17h15",
+    "home": "Lille",
+    "away": "Strasbourg",
+    "matchday": 15,
     "competition": "L1"
    }
   }
@@ -97,15 +97,27 @@
    },
    {
     "team": "Monaco",
-    "played": 13,
+    "played": 14,
     "pts": 23,
-    "diff": 5
+    "diff": 3
+   },
+   {
+    "team": "Rennes",
+    "played": 14,
+    "pts": 23,
+    "diff": 2
    },
    {
     "team": "Lille",
-    "played": 13,
+    "played": 14,
     "pts": 22,
-    "diff": 5
+    "diff": 3
+   },
+   {
+    "team": "Lorient",
+    "played": 14,
+    "pts": 22,
+    "diff": 3
    },
    {
     "team": "Brest",
@@ -124,18 +136,6 @@
     "played": 14,
     "pts": 20,
     "diff": 3
-   },
-   {
-    "team": "Rennes",
-    "played": 13,
-    "pts": 20,
-    "diff": 0
-   },
-   {
-    "team": "Lorient",
-    "played": 13,
-    "pts": 19,
-    "diff": 1
    },
    {
     "team": "Toulouse",
